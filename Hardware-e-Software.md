@@ -1,0 +1,1 @@
+La strumentazione necessaria per la realizzazione del progetto viene elencata di seguito:

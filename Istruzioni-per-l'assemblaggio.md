@@ -1,4 +1,4 @@
-Delle due breadboard che avete a disposizione, la prima verrà usata interamente per lo schermo LCD mentre la seconda conterrà i 4 led, il bottone e il piezo.
+Delle due breadboard che avete a disposizione, la prima verrà usata interamente per lo schermo LCD, mentre la seconda conterrà i 4 led, il bottone e il piezo.
 
 Prendete l'Arduino slave e la prima breadboard, inserite il vostro schermo LCD nella stessa, e connettete i 16 pin (da sinistra verso destra) nella seguente maniera:
 * LCD VSS pin a GND
@@ -16,10 +16,11 @@ Prendete l'Arduino slave e la prima breadboard, inserite il vostro schermo LCD n
 
 Se avete dubbi fate riferimento alla seguente immagine.
 
-![](https://docs.arduino.cc/static/7d7b6e99f40c7e55f2e9c6175c6db5b5/260cd/LCD_Base_bb_Fritz.png)
+![](https://docs.arduino.cc/static/7d7b6e99f40c7e55f2e9c6175c6db5b5/260cd/LCD_Base_bb_Fritz.png)  
 
-
-Collegato l'Arduino slave allo schermo LCD, dovremo ora connetterlo all'Arduino master, poiché per la connessione viene utilizzata la libreria 'Wire.h', e nel progetto vengono utilizzati un Arduino UNO e un Arduino MKR WiFi 1010, dovrete connettere i pin GND,A4 e A5 dell'Arduino UNO ai rispettivi pin GND, 11 e 12 dell'Arduino MKR WiFi 1010. Nel caso utilizzaste schede diverse fate riferimento alla seguente [pagina](https://www.arduino.cc/reference/en/language/functions/communication/wire/).
+  
+Collegato l'Arduino slave allo schermo LCD, dovremo ora connetterlo all'Arduino master, in modo che possa stampare i messaggi inviategli.  
+Poiché per la connessione viene utilizzata la libreria 'Wire.h', e nel progetto vengono utilizzati un Arduino UNO e un Arduino MKR WiFi 1010, dovrete connettere i pin GND, A4 e A5 dell'Arduino UNO ai rispettivi pin GND, 11 e 12 dell'Arduino MKR WiFi 1010. Nel caso utilizzaste schede diverse fate riferimento alla seguente [pagina](https://www.arduino.cc/reference/en/language/functions/communication/wire/).
 
 Prendete ora la seconda breadboard, i 4 LED di colori diversi e le 4 resistenze da 200 ohm e connettete ognuno come in figura, ossia il catodo (la gamba più corta) a massa, connettete poi l'anodo di ogni LED al seguente pin dell'Arduino MKR WiFi 1010:
 * LED verde al digital pin 7
@@ -27,6 +28,15 @@ Prendete ora la seconda breadboard, i 4 LED di colori diversi e le 4 resistenze 
 * LED rosso al digital pin 5 
 * LED blu al digital pin 4
 
-Tra l'anodo dei LED e i digital pin a cui sono collegato inserite per ognuno una resistenza.
+Tra l'anodo dei LED e i digital pin a cui sono collegati inserite per ognuno una resistenza.
 
 ![](https://docs.arduino.cc/static/52c238dba09c2e40b69e0612ff02ef0f/29114/circuit.png)
+
+Sempre sulla seconda breadboard dovremo poi inserire un bottone, che verrà utilizzato per inviare il comando al Raspberry Pi di scattare una foto.  
+Dunque prendete la resistenza da 10K ohm e il bottone, quest'ultimo è dotato di 4 pin, collegate un pin a 5V e sullo stesso lato orizzontale del bottone collegate l'altro pin a GND e nel mezzo inserite la resistenza da 10K ohm, collegate poi il pin opposto verticalmente al pin collegato a massa, il digital pin 8 dell'Arduino MKR WiFi 1010. Di seguito un'immagine da cui prendere spunto.
+
+![](https://docs.arduino.cc/static/73702ee121860fa04c7f6db5bc77183b/4ef49/circuit.png)
+
+Infine è rimasto da collegare il piezo in modo da poter riprodurre una melodia quando viene riconosciuto un utente autorizzato o meno.  
+Prendete il piezo e l'ultima resistenza da 220 ohm rimasta e collegate uno dei due pin del piezo a massa, il pin rimanente al digital pin 13 dell'Arduino MKR WiFi 1010 e tra i due pin inserite la resistenza. Di seguito un'immagine da cui trarre ispirazione.
+![](https://circuitdigest.com/sites/default/files/inlineimages/u5/Circuit-Diagram-of-Passive-buzzer-with-Arduino.png)

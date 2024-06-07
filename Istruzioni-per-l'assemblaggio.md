@@ -19,5 +19,11 @@ Se avete dubbi fate riferimento alla seguente immagine.
 ![](https://docs.arduino.cc/static/7d7b6e99f40c7e55f2e9c6175c6db5b5/260cd/LCD_Base_bb_Fritz.png)
 
 
-Collegato l'Arduino slave allo schermo LCD, dovremo ora connetterlo all'Arduino master. 
-Poiché per la connessione viene utilizzata la libreria 'Wire.h', e nel progetto vengono utilizzati un Arduino UNO e un Arduino MKR WiFi 1010, dovrete connettere i pin A4 e A5 dell'Arduino UNO ai rispettivi pin 11 e 12 dell'Arduino MKR WiFi 1010. Nel caso utilizzaste schede diverse fate riferimento alla seguente [pagina](https://www.arduino.cc/reference/en/language/functions/communication/wire/).
+Collegato l'Arduino slave allo schermo LCD, dovremo ora connetterlo all'Arduino master, poiché per la connessione viene utilizzata la libreria 'Wire.h', e nel progetto vengono utilizzati un Arduino UNO e un Arduino MKR WiFi 1010, dovrete connettere i pin GND,A4 e A5 dell'Arduino UNO ai rispettivi pin GND, 11 e 12 dell'Arduino MKR WiFi 1010. Nel caso utilizzaste schede diverse fate riferimento alla seguente [pagina](https://www.arduino.cc/reference/en/language/functions/communication/wire/).
+
+Nella seconda breadboard dovranno essere inseriti i 4 LED, il bottone e il piezo.
+Prendete i 4 LED di colori diversi e 4 resistenze da 200 ohm e connettete ognuno come in figura, ossia il catodo (la gamba più corta) a massa, tra l'anodo e la massa inserite poi per ogni LED una resistenza.
+Per il LED verde connettete l'anodo al pin 7 dell'Arduino MKR WiFi 1010.
+Per il LED verde connettete l'anodo al pin 7 dell'Arduino MKR WiFi 1010.
+
+![](https://docs.arduino.cc/static/52c238dba09c2e40b69e0612ff02ef0f/29114/circuit.png)

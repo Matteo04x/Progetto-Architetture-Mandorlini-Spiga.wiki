@@ -7,8 +7,8 @@ L'hardware necessario per la realizzazione del progetto viene elencato di seguit
 * Arduino MKR WiFi 1010
 * Arduino UNO
 * Raspberry Pi 3 B+
-* Una Webcam USB
-* Due Breadboard (5.5 cm x 8.2 cm)
+* Una webcam USB
+* Due breadboard (5.5 cm x 8.2 cm)
 * Uno schermo LCD
 * Un piezo
 * Un bottone

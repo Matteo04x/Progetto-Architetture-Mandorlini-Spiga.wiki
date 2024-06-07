@@ -6,7 +6,7 @@ Prima di caricare il codice sulle due schede Arduino dovrete installare alcune l
 
 La prima libreria che avete installato serve per far sì che l'Arduino possa utilizzare il protocollo MQTT, la seconda libreria è necessaria affinché l'Arduino possa connettersi alla rete Wifi.
 
-Inoltre dovrete installare un ulteriore libreria importandola direttamente nell'Arduino IDE per far sì che la melodia venga riprodotta correttamente. I passi da seguire sono i seguenti:
+Inoltre dovrete installare un'ulteriore libreria importandola direttamente nell'Arduino IDE per far sì che la melodia venga riprodotta correttamente. I passi da seguire sono i seguenti:
 * scaricate la libreria pitches.zip dalla sezione Code di questo progetto
 * aprite Arduino IDE 
 * cliccate su Sketch in alto a sinistra

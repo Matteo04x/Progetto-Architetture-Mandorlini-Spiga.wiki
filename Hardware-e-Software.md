@@ -1,13 +1,20 @@
-L'Hardware necessario per la realizzazione del progetto è il seguente:
-1. Arduino MKR WiFi 1010
-2. Arduino UNO
-3. Raspberry Pi 3 B+
-4. Due Breadboard (5.5 cm x 8.2 cm)
-5. Uno schermo LCD
-6. Un piezo
-7. Un bottone
-8. Quattro LED di colori diversi (1 giallo, 1 verde, 1 rosso, 1 blu)
-9. Sei resistenze da 220 ohm
-10. Una resistenza da 10K ohm
-11. Un potenziometro 10K ohm 
-12. Fili di collegamento
+Al fine della corretta implementazione del progetto, assicurarsi di avere il seguente software e hardware.
+
+Il software da installare è il seguente:
+* Arduino IDE
+
+L'hardware necessario per la realizzazione del progetto viene elencato di seguito:
+* Arduino MKR WiFi 1010
+* Arduino UNO
+* Raspberry Pi 3 B+
+* Due Breadboard (5.5 cm x 8.2 cm)
+* Uno schermo LCD
+* Un piezo
+* Un bottone
+* Quattro LED di colori diversi (1 giallo, 1 verde, 1 rosso, 1 blu)
+* Sei resistenze da 220 ohm
+* Una resistenza da 10K ohm
+* Un potenziometro 10K ohm 
+* Fili di collegamento
+
+N.B. Possono essere utilizzati anche componenti hardware diversi da quelli elencati sopra. Ad esempio, invece di utilizzare due breadboard distinte, è possibile usarne una più grande se disponibile, allo stesso modo, l'uso dell'Arduino MKR WiFi 1010 non è strettamente necessario; qualsiasi modello di Arduino con scheda WiFi integrata può essere utilizzato.

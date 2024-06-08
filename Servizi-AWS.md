@@ -55,3 +55,19 @@ Per quanto riguarda il secondo punto dobbiamo:
 9. Dal panello laterale selezionare "Impostazioni API", poi su "Tipi di supporto binari" cliccare "Gestisci tipi di supporti" e aggiungete image/png e image/jpeg, cliccare "Salva".
 
 Ora la vostra API è pronta ed ogni volta che verrà richiamata usando il metodo PUT con l'immagine nel corpo della richiesta, avverrà un caricamento sul bucket S3.
+
+### Amazon Rekognition
+Infine configuriamo il servizio principale. Il passaggio che vedremo servirà solo per implementare il riconoscimento facciale, quindi, inerente alla secondo funzionalità del progetto. Inoltre, in questo caso converrà utilizzare la CLI piuttosto che la console.
+1. Accedere alla Command Prompt.
+2. Digitare il comando `aws rekognition create-collection --collection-id faces`
+3. Chiudere il Command Prompt.
+
+NOTA: La tabella DynamoDB che contiene gli ID delle immagini degli utenti autorizzati conterrà un solo campo, ovvero la chiave di partizione, e sarà proprio questo ID, che sarà possibile generare chiamando il servizio index_faces di Amazon Rekognition a cui dovremmo passare:
+
+    Image={
+            'S3Object': {
+                'Bucket': bucket,
+                'Name': key
+            }
+        },
+    CollectionId="faces"  # collezione creata su rekognition

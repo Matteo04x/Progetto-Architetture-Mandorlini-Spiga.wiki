@@ -1,6 +1,6 @@
 Nell'immagine seguente è possibile vedere come sono stati organizzati i servizi AWS per permettere un corretto funzionamento del progetto.
 
-![Architettura AWS](https://github.com/Matteo04x/Progetto-Architetture-Mandorlini-Spiga/blob/main/Images/Architettura.png?raw=true)
+![Architettura AWS](https://github.com/Matteo04x/Progetto-Architetture-Mandorlini-Spiga/blob/main/Images/Archiitettura.png?raw=true)
 
 Tutto ha inizio quando il Raspberry Pi riceve il segnale che l'utente ha premuto il pulsante. A questo punto, una volta scattata la foto, viene effettuata una chiamata all'endpoint dell'API, disponibile all'indirizzo **<https://oy09g7odf7.execute-api.eu-west-2.amazonaws.com/dev/detect_labels>**, con l'immagine scattata inclusa nel corpo della richiesta. Questa chiamata è configurata come trigger per la funzione Lambda DetectLabels, che si occupa di acquisire l'immagine, convertirla nel formato appropriato e inviarla all'API **detect_labels** di Amazon Rekognition per l'analisi. I risultati dell'analisi vengono poi organizzati e salvati su una tabella DynamoDB. Infine, viene creato un messaggio di risposta per il Raspberry Pi, completando questa prima parte del processo.
 

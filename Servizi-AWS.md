@@ -6,16 +6,16 @@ Iniziamo a capire come configurare i vari servizi per permettere il funzionament
 
 1. Accedete alla console e ricercate il servizio Lambda.
 2. Dal pannello laterale selezionate "Functions" e cliccate su "Crea funzione".
-3. Date e un nome alla funzione (DetectLabels) e selezionate Python 3.12 come linguaggio.
+3. Date un nome alla funzione (DetectLabels) e selezionate Python 3.12 come linguaggio.
 4. Nella sezione del codice copiate il codice fornito nella sezione aws della repository oppure cliccate "Carica da" e importate il file DetectLabels.py.
 5. Selezionate il pannello "Configurazione" e poi dal menù a sinistra cliccate "Permessi".
 6. Selezionate il "ruolo" della vostra funzione (DetectLabels-role-efu6rd2x).
-7. Nella pagina in cui verrete reindirizzati (IAM) andate nella sezione Policy di autorizzazione e cliccate "Aggiungi autorizzazione" e poi "Collega policy".
+7. Nella pagina in cui verrete reindirizzati (IAM) andate nella sezione "Policy di autorizzazione" e cliccate "Aggiungi autorizzazione" e poi "Collega policy".
 8. Nella barra di ricerca selezionate e spuntate tutti i servizi AWS di cui la vostra funzione avrà bisogno (AmazonDynamoDBFullAccess, AmazonRekognitionFullAccess, CloudWatchLogsFullAccess)
 9. Chiudete la pagina IAM e tornate alla funzione Lambda.
 
 ### CloudWatch
-1. Questo servizio viene automaticamente integrato alle vostre funzioni Lambda, se così non fosse, basterà aggiungere la relativa policy come visto nel punto 9. precedente.
+1. Questo servizio viene automaticamente integrato alle vostre funzioni Lambda, se così non fosse, basterà aggiungere la relativa policy come visto nel punto 9. della Lambda functions.
 
 ### API Gateway
 1. Accedete alla console e ricercate il servizio API Gateway.
@@ -40,9 +40,10 @@ Il servizio S3 non è stato utilizzato per realizzare la funzionalità che abbia
 
 Abbiamo due modi per caricare oggetti sui bucket S3:
 1. Caricare manualmente immagini nel bucket cliccando su "Carica" e aggiungendo i vostri file.
-2. Caricare immagini in modo programmatico
+2. Caricare immagini in modo programmatico.
 
 Per quanto riguarda il secondo punto dobbiamo:
+
 1. Definire un'API su API Gateway.
 2. Creare una risorsa **/{bucket}/{filename}**.
 3. Creare un metodo con integrazione AWS, specificando, regione (definita nel vostro account), servizio (Simple Storage Service S3) e metodo (PUT).

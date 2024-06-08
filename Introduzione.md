@@ -1,4 +1,4 @@
-Il nostro progetto sfrutta il servizio di Amazon chiamato Rekognition per il riconoscimento di ciò che viene trovato nelle foto scattate. Questo servizio analizza le immagini e restituisce una descrizione di ciò che contengono, valutata con un grado di confidenza. Tuttavia, l'obiettivo del progetto va oltre il semplice riconoscimento di immagini: se viene individuata una persona, si avvia una procedura particolare che dipende dai permessi assegnati a tale persona.
+Il nostro progetto utilizza l'API DetectLabels di Amazon Rekognition di AWS per analizzare immagini e identificare etichette comuni nelle foto. L'analisi fornisce un elenco di etichette con descrizioni e punteggi di confidenza, che indicano la probabilità di accuratezza di ciascuna etichetta. Tuttavia, l'obiettivo del progetto va oltre il semplice riconoscimento di immagini: se viene individuata una persona, si avvia una procedura particolare che dipende dai permessi assegnati a tale persona.
 
 Il nostro progetto utilizza un protocollo leggero di messaggistica per la comunicazione tra dispositivi IoT, chiamato mosquitto o MQTT. 
 Iniziamo con l'hardware: abbiamo due Arduino, uno con scheda WiFi integrata e l'altro senza, e un Raspberry Pi. Il Raspberry Pi svolge un ruolo centrale, fungendo sia da broker MQTT che da client. L'Arduino, invece, agisce solo come client MQTT. 
@@ -7,9 +7,9 @@ L'Arduino con la scheda WiFi integrata, si comporta come un master nei confronti
 
 Quando un utente preme un bottone collegato all'Arduino master, questo invia un messaggio alla sua newsletter MQTT tramite il broker MQTT, che è il nostro Raspberry Pi.
 
-Una volta ricevuto il comando, il Raspberry Pi scatta una foto utilizzando una webcam USB collegata allo stesso. La foto viene poi inviata a un servizio di riconoscimento immagini di Amazon che analizza l'immagine e restituisce una descrizione di ciò che contiene, valutata con un grado di confidenza.
+Una volta ricevuto il comando, il Raspberry Pi scatta una foto utilizzando una webcam USB collegata allo stesso. La foto viene poi inviata ad una lambda function che, mediante una richiesta HTTP POST, comunica con il servizio di riconoscimento immagini di Amazon che analizza l'immagine e restituisce una descrizione di ciò che contiene, valutata con un grado di confidenza.
 
-Il Raspberry Pi controlla quindi se nella descrizione è stata individuata una persona. Se sì, invia la foto ad un altro servizio Amazon che la memorizza e poi esegue un'ulteriore verifica attraverso Amazon Rekognition per determinare se l'utente sia autorizzato o meno.
+Il Raspberry Pi controlla quindi se nella descrizione è stata individuata una persona. Se sì, esso invia la foto all'altra lambda function tramite una richiesta HTTP GET che, a sua volta, comunica con l'API di riconoscimento immagini di Amazon Rekognition che memorizza e poi esegue un'ulteriore verifica attraverso Amazon Rekognition per determinare se l'utente sia autorizzato o meno.
 
 Una volta ottenuta la risposta, il Raspberry Pi pubblica il risultato sulla sua newsletter MQTT.
 

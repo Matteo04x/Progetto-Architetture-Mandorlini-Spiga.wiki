@@ -9,7 +9,7 @@ Quando un utente preme un bottone collegato all'Arduino master, questo invia un 
 
 Una volta ricevuto il comando, il Raspberry Pi scatta una foto utilizzando una webcam USB collegata allo stesso. La foto viene poi inviata ad una lambda function che, mediante una richiesta HTTP POST, comunica con il servizio di riconoscimento immagini di Amazon che analizza l'immagine e restituisce una descrizione di ciò che contiene, valutata con un grado di confidenza.
 
-Il Raspberry Pi controlla quindi se nella descrizione è stata individuata una persona. Se sì, esso invia la foto all'altra lambda function tramite una richiesta HTTP GET che, a sua volta, comunica con l'API di riconoscimento immagini di Amazon Rekognition che memorizza e poi esegue un'ulteriore verifica attraverso Amazon Rekognition per determinare se l'utente sia autorizzato o meno.
+Il Raspberry Pi controlla quindi se nella descrizione è stata individuata una persona. Se sì, avvengono due richieste HTTP: la prima per salvare l'immagine sull'apposito bucket e la seconda per inviare la foto all'altra lambda function che, a sua volta, comunica con l'API di riconoscimento immagini di Amazon Rekognition per determinare se l'utente sia autorizzato o meno, cioè, determina se la sua foto è presente tra quelle contenute nel bucket o no.
 
 Una volta ottenuta la risposta, il Raspberry Pi pubblica il risultato sulla sua newsletter MQTT.
 

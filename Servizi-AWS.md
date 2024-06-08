@@ -14,6 +14,9 @@ Iniziamo a capire come configurare i vari servizi per permettere il funzionament
 8. Nella barra di ricerca selezionate e spuntate tutti i servizi AWS di cui la vostra funzione avrà bisogno (AmazonDynamoDBFullAccess, AmazonRekognitionFullAccess, CloudWatchLogsFullAccess)
 9. Chiudete la pagina IAM e tornate alla funzione Lambda.
 
+### CloudWatch
+1. Questo servizio viene automaticamente integrato alle vostre funzioni Lambda, se così non fosse, basterà aggiungere la relativa policy come visto nel punto 9. precedente.
+
 ### API Gateway
 1. Accedete alla console e ricercate il servizio API Gateway.
 2. Dal pannello laterale selezionate "API" e cliccate su "Crea API".
@@ -29,7 +32,25 @@ Iniziamo a capire come configurare i vari servizi per permettere il funzionament
 
 
 ### S3 Bucket
-Il servizio S3 non è stato utilizzato per realizzare la funzionalità che abbiamo preso in esempio pertanto si farà riferimento all'altra parte dell'architettura.
+Il servizio S3 non è stato utilizzato per realizzare la funzionalità che abbiamo preso in esempio, pertanto si farà riferimento all'altra parte dell'architettura.
 
+1. Accedete alla console e ricercate il servizio S3.
+2. Dal pannello laterale selezionate "Bucket" e cliccate su "Crea bucket".
+3. Nominate il bucket (AuthFace) e cliccare "Crea bucket".
 
-    
+Abbiamo due modi per caricare oggetti sui bucket S3:
+1. Caricare manualmente immagini nel bucket cliccando su "Carica" e aggiungendo i vostri file.
+2. Caricare immagini in modo programmatico
+
+Per quanto riguarda il secondo punto dobbiamo:
+1. Definire un'API su API Gateway.
+2. Creare una risorsa **/{bucket}/{filename}**.
+3. Creare un metodo con integrazione AWS, specificando, regione (definita nel vostro account), servizio (Simple Storage Service S3) e metodo (PUT).
+4. Selezionare come "Tipo di operazione" "Utilizza sostituzione percorso" e inserite il percorso della vostra API ({bucket}/{filename})
+5. Aprire il servizio IAM e create un nuovo ruolo (RekognitionAPIGatewayRole)
+6. Creare una policy inline, selezionando, servizio (S3), Operazioni concesso (PutObject) e per le Risorse cliccare "Aggiungi ARN" in cui dovrete incollare l'ARN del bucket con cui volete lavorare, infine nominare la policy creata.
+7. Tornare alla creazione del metodo su API Gateway e incollare l'ARN del ruolo appena creato nella sezione "Ruolo di esecuzione" e infine cliccare su "Crea metodo".
+8. Cliccare sul metodo PUT creato, andare alla sezione "Richiesta di integrazione", cliccare "Modifica", selezionare "Parametri del percorso URL" e inserire due parametri: bucket mappato da method.request.path.bucket e filename mappato da method.request.path.filename e infine premere "Salva".
+9. Dal panello laterale selezionare "Impostazioni API", poi su "Tipi di supporto binari" cliccare "Gestisci tipi di supporti" e aggiungete image/png e image/jpeg, cliccare "Salva".
+
+Ora la vostra API è pronta ed ogni volta che verrà richiamata usando il metodo PUT con l'immagine nel corpo della richiesta, avverrà un caricamento sul bucket S3.

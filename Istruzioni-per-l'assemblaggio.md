@@ -32,7 +32,7 @@ Prendete ora la seconda breadboard, i 4 LED di colori diversi e le 4 resistenze 
 * LED rosso al digital pin 5 
 * LED blu al digital pin 4
 
-Tra l'anodo dei LED e i digital pin a cui sono collegati inserite per ognuno una resistenza.
+Tra l'anodo dei LED e i digital pin a cui sono collegati inserite per ognuno una resistenza da 220 ohm.
 
 ![](https://github.com/Matteo04x/Progetto-Architetture-Mandorlini-Spiga/blob/main/Images/Circuito%20LED.png)
 

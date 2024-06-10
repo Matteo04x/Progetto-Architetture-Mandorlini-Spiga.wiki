@@ -5,7 +5,7 @@ Iniziamo con l'hardware: abbiamo due Arduino, uno con scheda WiFi integrata e l'
 
 L'Arduino con la scheda WiFi integrata, si comporta come un master nei confronti del secondo Arduino, che agisce come slave, il cui unico compito è quello di stampare i messaggi inviatigli dal master sullo schermo LCD a cui è collegato.
 
-Quando un utente preme un bottone collegato all'Arduino master, questo pubblica un messaggio alla sua newsletter MQTT tramite il broker MQTT, che è il nostro Raspberry Pi.
+Quando un utente preme un bottone collegato all'Arduino master, questo pubblica un messaggio sulla sua 'newsletter' MQTT tramite il broker MQTT, che è il nostro Raspberry Pi.
 
 Una volta ricevuto il comando, il Raspberry Pi scatta una foto utilizzando una webcam USB collegata allo stesso. La foto viene poi inviata ad una lambda function che, mediante una richiesta HTTP POST, comunica con il servizio di riconoscimento immagini di Amazon che analizza l'immagine e restituisce una descrizione di ciò che contiene, valutata con un grado di confidenza.
 

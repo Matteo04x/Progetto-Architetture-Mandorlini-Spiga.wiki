@@ -14,7 +14,7 @@ Inoltre dovrete installare un'ulteriore libreria importandola direttamente nell'
 * cliccate poi su Add .ZIP library e selezionate la libreria pitches.zip
 
 
-Fatto ciò scaricate la cartella Master e la cartella Slave dalla pagina code di questo progetto.
+Fatto ciò, scaricate la cartella Master e la cartella Slave dalla pagina code di questo progetto.
 Aprite il file Master.ino, contenuto nella cartella Master, nell'Arduino IDE e modificate i parametri contenuti nel file 'secrets.h', inserendo il nome e la password della vostra rete wifi rispettivamente nelle macro WIFI_SSID e WIFI_PASSWORD. Inoltre, nel caso aveste utilizzato un nome utente o una password diversa per il broker MQTT dovrete modificare anche le macro relative allo stesso, altrimenti il vostro Arduino non sarà in grado di connettersi al broker, e di conseguenza non potrà utilizzare il protocollo MQTT. Nella macro MQTT_BROKER_IP dovrete poi inserire l'indirizzo ip restituito dal comando **hostname - I** eseguito in precedenza sul Raspberry Pi.
 
     #define WIFI_SSID "" // Inserire il nome della rete WiFi tra le virgolette

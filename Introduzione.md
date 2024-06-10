@@ -15,6 +15,6 @@ Una volta ottenuta la risposta, il Raspberry Pi pubblica il risultato sulla sua 
 
 L'Arduino legge il risultato dell'elaborazione, pubblicato dal Raspberry, e se rileva che l'utente è autorizzato, attiva un LED blu e suona una melodia specifica. Se l'utente non è autorizzato, invece, l'Arduino accenderà un LED rosso e suonerà una melodia diversa. In entrambi i casi, dopo aver finito di riprodurre la melodia l'Arduino stamperà i 9 oggetti individuati dal servizio con il loro grado di confidenza.
 
-In alternativa, se non viene rilevata nessuna persona nell'immagine, l'Arduino si comporta normalmente senza attivare il LED o suonare la melodia, ma stampando i 10 oggetti col grado di confidenza più alto riconosciuti dal servizio nell'immagine scattata.
+In alternativa, se non viene rilevata nessuna persona nell'immagine, l'Arduino si comporta normalmente senza attivare i LED o suonare la melodia, ma stampando i 10 oggetti col grado di confidenza più alto riconosciuti dal servizio nell'immagine scattata.
 
-L'Arduino master controlla anche due LED: uno verde che indica la sua disponibilità per nuove richieste e uno giallo che si accende quando il bottone viene premuto e rimane acceso fino a quando l'altro Arduino, lo slave, ha completato il suo compito di stampa.
+Inoltre, l'Arduino master controlla anche due LED: uno verde che indica la sua disponibilità per nuove richieste e uno giallo che si accende quando una richiesta è in elaborazione.

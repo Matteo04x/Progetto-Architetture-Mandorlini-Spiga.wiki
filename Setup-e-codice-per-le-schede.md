@@ -1,4 +1,4 @@
-# MQTT BROKER
+## MQTT Broker
 
 Aprite una nuova finestra del terminale sul Raspberry Pi
 
@@ -26,7 +26,7 @@ Ora, testate l'installazione eseguendo il seguente comando:
 Questo comando restituisce la versione di Mosquitto attualmente in esecuzione sul tuo Raspberry Pi, sarà la versione 2.0.11 o superiore.
 
 ***
-# ARDUINO
+## Arduino
 Prima di caricare il codice sulle due schede Arduino dovrete installare alcune librerie sull'IDE di Arduino. Seguite i seguenti passaggi:
 * aprite Arduino IDE
 * dirigetevi sulla barra laterale a sinistra

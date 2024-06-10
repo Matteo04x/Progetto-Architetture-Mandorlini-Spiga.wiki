@@ -1,5 +1,3 @@
-## MQTT Broker
-
 Aprite una nuova finestra del terminale sul Raspberry Pi
 
 ![](https://github.com/Matteo04x/Progetto-Architetture-Mandorlini-Spiga/blob/main/Images/Terminale%20Raspberry%20Pi.webp)

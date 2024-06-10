@@ -1,4 +1,3 @@
-## Arduino
 Prima di caricare il codice sulle due schede Arduino dovrete installare alcune librerie sull'IDE di Arduino. Seguite i seguenti passaggi:
 * aprite Arduino IDE
 * dirigetevi sulla barra laterale a sinistra

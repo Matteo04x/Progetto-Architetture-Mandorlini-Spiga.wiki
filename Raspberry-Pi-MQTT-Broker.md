@@ -1,4 +1,6 @@
-Aprite una nuova finestra del terminale sul Raspberry Pi
+Per installare il Mosquitto Broker sul vostro Raspberry Pi, seguite i seguenti passaggi:  
+
+Aprite una nuova finestra del terminale
 
 ![](https://github.com/Matteo04x/Progetto-Architetture-Mandorlini-Spiga/blob/main/Images/Terminale%20Raspberry%20Pi.webp)
 
@@ -16,14 +18,6 @@ Per fare in modo che Mosquitto si avvii automaticamente quando il Raspberry Pi s
 
     sudo systemctl enable mosquitto.service
 
-Ora, testate l'installazione eseguendo il seguente comando:
-
-    mosquitto -v
-
-Questo comando restituisce la versione di Mosquitto attualmente in esecuzione sul tuo Raspberry Pi, sarà la versione 2.0.11 o superiore.
-
-***
-
 Eseguite poi il seguente comando, sostituendo YOUR_USERNAME con il nome utente che volete utilizzare:
 
     sudo mosquitto_passwd -c /etc/mosquitto/passwd YOUR_USERNAME
@@ -32,7 +26,7 @@ Nel nostro caso abbiamo utilizzato l'utente MQTT Mandorlini-Spiga, eseguite il c
 
     sudo mosquitto_passwd -c /etc/mosquitto/passwd Mandorlini-Spiga
 
-Quando eseguite il comando precedente con il nome utente desiderato, vi verrà chiesto di inserire una password (la password da noi utilizzata è stata password). Nessun carattere verrà visualizzato mentre inserite la password. Inserite la password e memorizzate la combinazione utente/password, vi servirà nei vostri progetti per effettuare la connessione con il broker.
+Quando eseguite il comando precedente con il nome utente desiderato, vi verrà chiesto di inserire una password (la password da noi utilizzata è stata password). Nessun carattere verrà visualizzato mentre inserite la password. Inserite la password e memorizzate la combinazione utente/password, vi servirà per effettuare la connessione con il broker.
 
 Il comando precedente crea un file di password chiamato passwd nella directory /etc/mosquitto.
 
@@ -66,7 +60,7 @@ Per verificare se Mosquitto è effettivamente in esecuzione, potete eseguire il 
 
 Ora avete l'autenticazione con nome utente e password abilitata. Ricordate che ogni volta che vorrete comunicare con il broker, dovrete fornire il nome utente e la password.
 
-Per utilizzare il broker Mosquitto con le schede Arduino, dovrete conoscere l'indirizzo IP del vostro Raspberry Pi. Per recuperare l'indirizzo IP del vostro Raspberry Pi, digitate il seguente comando nella finestra del terminale del vostro Pi:
+Per utilizzare il broker Mosquitto con le schede Arduino, dovrete conoscere l'indirizzo IP del vostro Raspberry Pi. Per recuperare l'indirizzo IP del vostro Raspberry Pi, digitate il seguente comando nella finestra del terminale del vostro Raspberry:
 
     hostname -I
 

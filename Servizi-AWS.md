@@ -36,7 +36,7 @@ Il servizio S3 non è stato utilizzato per realizzare la funzionalità che abbia
 
 1. Accedete alla console e ricercate il servizio S3.
 2. Dal pannello laterale selezionate "Bucket" e cliccate su "Crea bucket".
-3. Nominate il bucket (AuthFace) e cliccare "Crea bucket".
+3. Nominate il bucket (AuthFace) e cliccate "Crea bucket".
 
 Abbiamo due modi per caricare oggetti sui bucket S3:
 1. Caricare manualmente immagini nel bucket cliccando su "Carica" e aggiungendo i vostri file.
@@ -57,12 +57,12 @@ Per quanto riguarda il secondo punto dobbiamo:
 Ora la vostra API è pronta ed ogni volta che verrà richiamata usando il metodo PUT con l'immagine nel corpo della richiesta, avverrà un caricamento sul bucket S3.
 
 ### Amazon Rekognition
-Infine configuriamo il servizio principale. Il passaggio che vedremo servirà solo per implementare il riconoscimento facciale, quindi, inerente alla secondo funzionalità del progetto. Inoltre, in questo caso converrà utilizzare la CLI piuttosto che la console.
-1. Accedere alla Command Prompt.
+Infine configuriamo il servizio principale. Il passaggio che vedremo servirà solo per implementare il riconoscimento facciale, quindi, inerente alla seconda funzionalità del progetto. Inoltre, in questo caso converrà utilizzare la CLI piuttosto che la console.
+1. Accedere al Command Prompt del vostro pc.
 2. Digitare il comando `aws rekognition create-collection --collection-id faces`
 3. Chiudere il Command Prompt.
 
-NOTA: La tabella DynamoDB che contiene gli ID delle immagini degli utenti autorizzati conterrà un solo campo, ovvero la chiave di partizione, e sarà proprio questo ID, che sarà possibile generare chiamando il servizio index_faces di Amazon Rekognition a cui dovremmo passare:
+**NOTA:** La tabella DynamoDB che contiene gli ID delle immagini degli utenti autorizzati conterrà un solo campo, ovvero la chiave di partizione, e sarà proprio questo ID, che sarà possibile generare chiamando il servizio index_faces di Amazon Rekognition a cui dovremmo passare:
 
     Image={
             'S3Object': {

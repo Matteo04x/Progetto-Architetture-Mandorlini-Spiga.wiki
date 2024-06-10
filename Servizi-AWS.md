@@ -15,7 +15,7 @@ Iniziamo a capire come configurare i vari servizi per permettere il funzionament
 9. Chiudete la pagina IAM e tornate alla funzione Lambda.
 
 ### CloudWatch
-1. Questo servizio viene automaticamente integrato alle vostre funzioni Lambda, se così non fosse, basterà aggiungere la relativa policy come visto nel punto 9. della Lambda functions.
+1. Questo servizio viene automaticamente integrato alle vostre funzioni Lambda, se così non fosse, basterà aggiungere la relativa policy come visto nel punto 8. della Lambda functions.
 
 ### API Gateway
 1. Accedete alla console e ricercate il servizio API Gateway.

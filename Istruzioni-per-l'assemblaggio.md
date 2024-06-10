@@ -37,7 +37,7 @@ Tra l'anodo dei LED e i digital pin a cui sono collegati inserite per ognuno una
 ![](https://github.com/Matteo04x/Progetto-Architetture-Mandorlini-Spiga/blob/main/Images/Circuito%20LED.png)
 
 Sempre sulla seconda breadboard dovremo poi inserire un bottone, che verrà utilizzato per inviare il comando al Raspberry Pi di scattare una foto.  
-Dunque prendete la resistenza da 10K ohm e il bottone, quest'ultimo è dotato di 4 pin, collegate un pin a 5V e sullo stesso lato orizzontale del bottone collegate l'altro pin a GND e nel mezzo inserite la resistenza da 10K ohm, collegate poi il pin opposto verticalmente al pin collegato a massa, il digital pin 8 dell'Arduino MKR WiFi 1010. Di seguito un'immagine da cui prendere spunto.
+Dunque prendete la resistenza da 10K ohm e il bottone, quest'ultimo è dotato di 4 pin, collegate un pin a 5V e sullo stesso lato orizzontale del bottone collegate l'altro pin a GND e nel mezzo inserite la resistenza da 10K ohm, collegate poi il pin opposto verticalmente al pin collegato a massa, al digital pin 8 dell'Arduino MKR WiFi 1010. Di seguito un'immagine da cui prendere spunto.
 
 ![](https://github.com/Matteo04x/Progetto-Architetture-Mandorlini-Spiga/blob/main/Images/Circuito%20Bottone.png)
 

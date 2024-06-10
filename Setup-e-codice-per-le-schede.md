@@ -1,3 +1,27 @@
+# MQTT BROKER
+
+Aprite una nuova finestra del terminale sul Raspberry Pi, ed eseguite il seguente comando per aggiornare il sistema:
+
+    sudo apt update && sudo apt upgrade
+
+Premete poi Y e Enter, e aspettate la fine dell'aggiornamento.
+
+Per installare il Mosquitto Broker inserite questo comando nel terminale:
+
+    sudo apt install -y mosquitto mosquitto-clients
+
+Per fare in modo che Mosquitto si avvii automaticamente quando il Raspberry Pi si accende, è necessario eseguire il seguente comando:
+
+    sudo systemctl enable mosquitto.service
+
+Ora, testate l'installazione eseguendo il seguente comando:
+
+    mosquitto -v
+
+
+Questo comando restituisce la versione di Mosquitto attualmente in esecuzione sul tuo Raspberry Pi, sarà la versione 2.0.11 o superiore.
+
+***
 Prima di caricare il codice sulle due schede Arduino dovrete installare alcune librerie sull'IDE di Arduino. Seguite i seguenti passaggi:
 * aprite Arduino IDE
 * dirigetevi sulla barra laterale a sinistra

@@ -3,7 +3,7 @@ Il nostro progetto utilizza l'API DetectLabels di Amazon Rekognition di AWS per 
 Il nostro progetto utilizza un protocollo leggero di messaggistica per la comunicazione tra dispositivi IoT, chiamato mosquitto o MQTT. 
 Iniziamo con l'hardware: abbiamo due Arduino, uno con scheda WiFi integrata e l'altro senza, e un Raspberry Pi. Il Raspberry Pi svolge un ruolo centrale, fungendo sia da broker MQTT che da client. L'Arduino, invece, agisce solo come client MQTT. 
 
-L'Arduino con la scheda WiFi integrata, si comporta come un master nei confronti del secondo Arduino, che agisce come slave, il cui unico compito è quello di stampare i messaggi inviatigli dal master sullo schermo LCD a cui è collegato.
+L'Arduino con la scheda WiFi integrata, si comporta come un master nei confronti del secondo Arduino, che agisce come slave, il cui unico compito è quello di stampare i messaggi inviategli dal master sullo schermo LCD a cui è collegato.
 
 Quando un utente preme un bottone collegato all'Arduino master, questo pubblica un messaggio sulla sua 'newsletter' MQTT tramite il broker MQTT, che è il nostro Raspberry Pi.
 

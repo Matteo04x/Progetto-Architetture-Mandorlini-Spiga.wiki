@@ -7,6 +7,8 @@ Prendete l'Arduino slave e la prima breadboard, inserite il vostro schermo LCD n
 * LCD RS pin al digital pin 12 dell'Arduino UNO
 * LCD R/W pin a GND
 * LCD Enable pin al digital pin 11 dell'Arduino UNO
+* LCD DB4 pin
+* LCD DB4 pin
 * LCD DB4 pin al digital pin 5 dell'Arduino UNO
 * LCD DB5 pin al digital pin 4 dell'Arduino UNO
 * LCD DB6 pin al digital pin 3 dell'Arduino UNO

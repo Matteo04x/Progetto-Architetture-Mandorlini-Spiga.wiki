@@ -28,4 +28,4 @@ Aprite il file Master.ino, contenuto nella cartella Master, nell'Arduino IDE e c
 
 Collegate l'Arduino MKR WiFi 1010 al vostro pc e caricate il file Master.ino sulla scheda attraverso l'Arduino IDE.
 
-Fate ora la stessa cosa ma per lo slave, quindi aprite il file Slave.ino, contenuto nella cartella Slave, sull'Arduino IDE, collegate poi l'Arduino UNO al vostro pc e caricate il codice. 
+Fate ora la stessa cosa ma per lo slave, quindi aprite il file Slave.ino, contenuto nella cartella Slave, sull'Arduino IDE, collegate l'Arduino UNO al vostro pc e caricate il codice. 

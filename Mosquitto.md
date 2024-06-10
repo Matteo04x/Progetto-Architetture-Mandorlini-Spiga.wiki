@@ -4,7 +4,7 @@ La comunicazione MQTT funziona come un sistema di pubblicazione e sottoscrizione
 
 Il broker MQTT è responsabile della ricezione di tutti i messaggi, del filtraggio dei messaggi, della decisione su chi è interessato a essi e poi della pubblicazione del messaggio a tutti i client sottoscritti.
 
-![](https://github.com/Matteo04x/Progetto-Architetture-Mandorlini-Spiga/blob/main/Images/mqtt_broker.webp)
+![](https://github.com/Matteo04x/Progetto-Architetture-Mandorlini-Spiga/blob/main/Images/MQTT%20Broker.webp)
 
 Vi sono diversi broker che potete utilizzare, nel nostro progetto noi utilizzeremo il Mosquitto Broker installato su un Raspberry Pi.
 

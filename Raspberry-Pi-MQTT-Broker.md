@@ -32,7 +32,7 @@ Nel nostro caso abbiamo utilizzato l'utente MQTT Mandorlini-Spiga, eseguite il c
 
     sudo mosquitto_passwd -c /etc/mosquitto/passwd Mandorlini-Spiga
 
-Quando eseguite il comando precedente con il nome utente desiderato, vi verrà chiesto di inserire una password. Nessun carattere verrà visualizzato mentre inserite la password. Inserite la password e memorizzate la combinazione utente/password, vi servirà nei vostri progetti per effettuare la connessione con il broker.
+Quando eseguite il comando precedente con il nome utente desiderato, vi verrà chiesto di inserire una password(la password da noi utilizzata è stata password). Nessun carattere verrà visualizzato mentre inserite la password. Inserite la password e memorizzate la combinazione utente/password, vi servirà nei vostri progetti per effettuare la connessione con il broker.
 
 Il comando precedente crea un file di password chiamato passwd nella directory /etc/mosquitto.
 

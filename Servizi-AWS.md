@@ -7,7 +7,7 @@ Iniziamo a capire come configurare i vari servizi per permettere il funzionament
 1. Accedete alla console e ricercate il servizio Lambda.
 2. Dal pannello laterale selezionate "Functions" e cliccate su "Crea funzione".
 3. Date un nome alla funzione (DetectLabels) e selezionate Python 3.12 come linguaggio.
-4. Nella sezione del codice copiate il codice fornito nella sezione aws della repository oppure cliccate "Carica da" e importate il file DetectLabels.py.
+4. Nella sezione del codice copiate il codice fornito nella sezione aws del repository oppure cliccate "Carica da" e importate il file DetectLabels.py.
 5. Selezionate il pannello "Configurazione" e poi dal menù a sinistra cliccate "Permessi".
 6. Selezionate il "ruolo" della vostra funzione (DetectLabels-role-efu6rd2x).
 7. Nella pagina in cui verrete reindirizzati (IAM) andate nella sezione "Policy di autorizzazione" e cliccate "Aggiungi autorizzazione" e poi "Collega policy".

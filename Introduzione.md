@@ -13,7 +13,7 @@ Il Raspberry Pi controlla quindi se nella descrizione è stata individuata una p
 
 Una volta ottenuta la risposta, il Raspberry Pi pubblica il risultato sulla sua newsletter MQTT.
 
-L'Arduino legge il risultato dell'elaborazione, pubblicato dal Raspberry, e se rileva che l'utente è autorizzato, attiva un LED blu e suona una melodia specifica per indicare l'accesso consentito. Invece, se l'autorizzazione viene negata, l'Arduino accende un LED rosso e suona una melodia diversa per segnalare che l'accesso è stato respinto. Dopo aver finito di riprodurre la melodia l'Arduino stamperà i 9 oggetti individuati dal servizio con il loro grado di confidenza.
+L'Arduino legge il risultato dell'elaborazione, pubblicato dal Raspberry, e se rileva che l'utente è autorizzato, attiva un LED blu e suona una melodia specifica. Se l'utente non è autorizzato, invece, l'Arduino accenderà un LED rosso e suonerà una melodia diversa. In entrambi i casi, dopo aver finito di riprodurre la melodia l'Arduino stamperà i 9 oggetti individuati dal servizio con il loro grado di confidenza.
 
 In alternativa, se non viene rilevata nessuna persona nell'immagine, l'Arduino si comporta normalmente senza attivare il LED o suonare la melodia, ma stampando i 10 oggetti col grado di confidenza più alto riconosciuti dal servizio nell'immagine scattata.
 

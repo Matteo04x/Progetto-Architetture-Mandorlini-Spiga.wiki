@@ -32,3 +32,7 @@ Fate riferimento alle seguenti righe:
     152    url = f'https://7zkgxx1i53.execute-api.eu-west-2.amazonaws.com/dev/input-faces/{user_image_name}.jpg'
 
     159    request_url = f'https://7zkgxx1i53.execute-api.eu-west-2.amazonaws.com/dev/inputface'
+
+Eseguite poi il comando, in modo da mandare in esecuzione il client MQTT:
+
+    python3 mqtt_client.py

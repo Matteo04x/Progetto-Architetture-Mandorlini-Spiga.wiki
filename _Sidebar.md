@@ -2,7 +2,7 @@
 2. [Hardware e Software](https://github.com/Matteo04x/Progetto-Architetture-Mandorlini-Spiga/wiki/Hardware-e-Software)
 3. [Istruzioni per l'assemblaggio](https://github.com/Matteo04x/Progetto-Architetture-Mandorlini-Spiga/wiki/Istruzioni-per-l'assemblaggio)
 4. [Architettura AWS](https://github.com/Matteo04x/Progetto-Architetture-Mandorlini-Spiga/wiki/Architettura-AWS)
-5. [Setup dei servizi](https://github.com/Matteo04x/Progetto-Architetture-Mandorlini-Spiga/wiki/Servizi-AWS)
+5. [Setup dei servizi AWS](https://github.com/Matteo04x/Progetto-Architetture-Mandorlini-Spiga/wiki/Setup-dei-servizi-AWS)
 6. [Funzioni Lambda](https://github.com/Matteo04x/Progetto-Architetture-Mandorlini-Spiga/wiki/Funzioni-Lambda)
 7. [Mosquitto](https://github.com/Matteo04x/Progetto-Architetture-Mandorlini-Spiga/wiki/Mosquitto)
 8. [Raspberry Pi MQTT Broker](https://github.com/Matteo04x/Progetto-Architetture-Mandorlini-Spiga/wiki/Raspberry-Pi-MQTT-Broker)

@@ -8,4 +8,4 @@ Il broker MQTT è responsabile della ricezione di tutti i messaggi, del filtragg
 
 Vi sono diversi broker che potete utilizzare, nel nostro progetto noi utilizzeremo il Mosquitto Broker installato su un Raspberry Pi.
 
-Potete anche installare il broker Mosquitto sul un PC (che non è conveniente come usare una scheda Raspberry Pi, perché dovreste tenere il vostro computer acceso tutto il tempo per mantenere attiva la connessione MQTT tra i vostri dispositivi).
+Potete anche installare il Mosquitto Broker su un PC (che non è conveniente come usare una scheda Raspberry Pi, perché dovreste tenere il vostro computer acceso tutto il tempo per mantenere attiva la connessione MQTT tra i vostri dispositivi).

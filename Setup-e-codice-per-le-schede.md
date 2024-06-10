@@ -93,15 +93,15 @@ Inoltre dovrete installare un'ulteriore libreria importandola direttamente nell'
 
 
 Fatto ciò scaricate la cartella Master e la cartella Slave dalla pagina code di questo progetto.
-Aprite il file Master.ino, contenuto nella cartella Master, nell'Arduino IDE e modificate i parametri contenuti nel file 'secrets.h', inserendo il nome e la password della vostra rete wifi rispettivamente nelle macro WIFI_SSID e WIFI_PASSWORD. Inoltre, se diverse, dovrete modificare anche le macro relative al broker MQTT, altrimenti il vostro Arduino non sarà in grado di connettersi al broker, e di conseguenza non potrà utilizzare il protocollo MQTT.
+Aprite il file Master.ino, contenuto nella cartella Master, nell'Arduino IDE e modificate i parametri contenuti nel file 'secrets.h', inserendo il nome e la password della vostra rete wifi rispettivamente nelle macro WIFI_SSID e WIFI_PASSWORD. Inoltre, nel caso aveste utilizzato un nome utente o una password diversa per il broker MQTT dovrete modificare anche le macro relative allo stesso, altrimenti il vostro Arduino non sarà in grado di connettersi al broker, e di conseguenza non potrà utilizzare il protocollo MQTT. Nella macro MQTT_BROKER_IP dovrete poi inserire l'indirizzo ip restituito dal comando **hostname - I** eseguito in precedenza sul Raspberry Pi.
 
     #define WIFI_SSID "" // Inserire il nome della rete WiFi tra le virgolette
     #define WIFI_PASSWORD "" // Inserire la password della rete WiFi tra le virgolette
 
-    #define MQTT_BROKER_IP "192.168.68.109"
+    #define MQTT_BROKER_IP "192.168.1.144"
     #define MQTT_BROKER_PORT 1883
-    #define MQTT_BROKER_USERNAME "Mandorlini-Spiga"
-    #define MQTT_BROKER_PASSWORD "password"
+    #define MQTT_BROKER_USERNAME "Mandorlini-Spiga" //Inserire il nome utente del broker se diverso
+    #define MQTT_BROKER_PASSWORD "password" //Inserire la password del broker se diversa
     #define MQTT_CLIENT_ID "Arduino"
 
 Collegate l'Arduino MKR WiFi 1010 al vostro pc e caricate il file Master.ino sulla scheda attraverso l'Arduino IDE.

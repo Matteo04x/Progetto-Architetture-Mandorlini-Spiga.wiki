@@ -25,6 +25,7 @@ Ora, testate l'installazione eseguendo il seguente comando:
 Questo comando restituisce la versione di Mosquitto attualmente in esecuzione sul tuo Raspberry Pi, sarà la versione 2.0.11 o superiore.
 
 ***
+
 Eseguite poi il seguente comando, sostituendo YOUR_USERNAME con il nome utente che volete utilizzare:
 
     sudo mosquitto_passwd -c /etc/mosquitto/passwd YOUR_USERNAME
@@ -55,6 +56,24 @@ Aggiungete le seguenti tre righe per consentire la connessione agli utenti auten
 
 ![](https://github.com/Matteo04x/Progetto-Architetture-Mandorlini-Spiga/blob/main/Images/MQTT%20Broker%20configuration%20file.webp)
 
+Premete CTRL-X, poi Y, e infine premete Enter per uscire e salvare le modifiche.
+
+Riavviate Mosquitto affinché le modifiche abbiano effetto.
+
+    sudo systemctl restart mosquitto
+
+Per verificare se Mosquitto è effettivamente in esecuzione, potete eseguire il seguente comando:
+
+    sudo systemctl status mosquitto
+
+Ora avete l'autenticazione con nome utente e password abilitata. Ricordate che ogni volta che vorrete comunicare con il broker, dovrete fornire il nome utente e la password.
+
+Per utilizzare il broker Mosquitto con le schede Arduino, dovrete conoscere l'indirizzo IP del vostro Raspberry Pi. Per recuperare l'indirizzo IP del vostro Raspberry Pi, digitate il seguente comando nella finestra del terminale del vostro Pi:
+
+    hostname -I
+
+![](https://github.com/Matteo04x/Progetto-Architetture-Mandorlini-Spiga/blob/main/Images/Raspberry%20Pi%20ip.webp)
+
 ***
 ## Arduino
 Prima di caricare il codice sulle due schede Arduino dovrete installare alcune librerie sull'IDE di Arduino. Seguite i seguenti passaggi:
@@ -75,6 +94,15 @@ Inoltre dovrete installare un'ulteriore libreria importandola direttamente nell'
 
 Fatto ciò scaricate la cartella Master e la cartella Slave dalla pagina code di questo progetto.
 Aprite il file Master.ino, contenuto nella cartella Master, nell'Arduino IDE e modificate i parametri contenuti nel file 'secrets.h', inserendo il nome e la password della vostra rete wifi rispettivamente nelle macro WIFI_SSID e WIFI_PASSWORD. Inoltre, se diverse, dovrete modificare anche le macro relative al broker MQTT, altrimenti il vostro Arduino non sarà in grado di connettersi al broker, e di conseguenza non potrà utilizzare il protocollo MQTT.
+
+    #define WIFI_SSID "" // Inserire il nome della rete WiFi tra le virgolette
+    #define WIFI_PASSWORD "" // Inserire la password della rete WiFi tra le virgolette
+
+    #define MQTT_BROKER_IP "192.168.68.109"
+    #define MQTT_BROKER_PORT 1883
+    #define MQTT_BROKER_USERNAME "Mandorlini-Spiga"
+    #define MQTT_BROKER_PASSWORD "password"
+    #define MQTT_CLIENT_ID "Arduino"
 
 Collegate l'Arduino MKR WiFi 1010 al vostro pc e caricate il file Master.ino sulla scheda attraverso l'Arduino IDE.
 

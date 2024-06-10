@@ -22,8 +22,38 @@ Ora, testate l'installazione eseguendo il seguente comando:
 
     mosquitto -v
 
-
 Questo comando restituisce la versione di Mosquitto attualmente in esecuzione sul tuo Raspberry Pi, sarà la versione 2.0.11 o superiore.
+
+***
+Eseguite poi il seguente comando, sostituendo YOUR_USERNAME con il nome utente che volete utilizzare:
+
+    sudo mosquitto_passwd -c /etc/mosquitto/passwd YOUR_USERNAME
+
+Nel nostro caso abbiamo utilizzato l'utente MQTT Mandorlini-Spiga, eseguite il comando come segue:
+
+    sudo mosquitto_passwd -c /etc/mosquitto/passwd Mandorlini-Spiga
+
+Quando eseguite il comando precedente con il nome utente desiderato, vi verrà chiesto di inserire una password. Nessun carattere verrà visualizzato mentre inserite la password. Inserite la password e memorizzate la combinazione utente/password, vi servirà nei vostri progetti per effettuare la connessione con il broker.
+
+Il comando precedente crea un file di password chiamato passwd nella directory /etc/mosquitto.
+
+Ora, dobbiamo modificare il file di configurazione di Mosquitto in modo che consenta solo l'autenticazione con il nome utente e la password che abbiamo definito.
+
+Eseguite il seguente comando per modificare il file di configurazione:
+
+    sudo nano /etc/mosquitto/mosquitto.conf
+
+Aggiungete la seguente riga in cima al file (assicuratevi che sia in cima al file, altrimenti non funzionerà):
+
+    per_listener_settings true
+
+Aggiungete le seguenti tre righe per consentire la connessione agli utenti autenticati e dire a Mosquitto dove si trova il file username/password:
+
+    allow_anonymous false
+    listener 1883
+    password_file /etc/mosquitto/passwd
+
+![](https://github.com/Matteo04x/Progetto-Architetture-Mandorlini-Spiga/blob/main/Images/MQTT%20Broker%20configuration%20file.webp)
 
 ***
 ## Arduino

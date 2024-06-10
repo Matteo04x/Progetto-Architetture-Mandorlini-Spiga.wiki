@@ -41,8 +41,8 @@ Dunque prendete la resistenza da 10K ohm e il bottone, quest'ultimo è dotato di
 
 ![](https://github.com/Matteo04x/Progetto-Architetture-Mandorlini-Spiga/blob/main/Images/Circuito%20Bottone.png)
 
-Infine è rimasto da collegare il piezo in modo da poter riprodurre una melodia quando viene riconosciuto un utente autorizzato o meno.  
-Prendete il piezo e l'ultima resistenza da 220 ohm rimasta e collegate uno dei due pin del piezo a massa, il pin rimanente al digital pin 13 dell'Arduino MKR WiFi 1010 e tra i due pin inserite la resistenza. Di seguito un'immagine da cui trarre ispirazione.
+Infine, è rimasto da collegare il piezo in modo da poter riprodurre una melodia quando viene riconosciuto un utente autorizzato o meno.  
+Prendete il piezo e l'ultima resistenza da 220 ohm e collegate uno dei due pin del piezo a massa, il pin rimanente al digital pin 13 dell'Arduino MKR WiFi 1010 e tra i due pin inserite la resistenza. Di seguito un'immagine da cui trarre ispirazione.
 
 ![](https://github.com/Matteo04x/Progetto-Architetture-Mandorlini-Spiga/blob/main/Images/Circuito%20Piezo.png)
 

@@ -1,6 +1,6 @@
 Delle due breadboard che avete a disposizione, la prima verrà usata interamente per lo schermo LCD, mentre la seconda conterrà i 4 led, il bottone e il piezo.
 
-Prendete l'Arduino slave e la prima breadboard, inserite il vostro schermo LCD nella stessa, e connettete i 16 pin (da sinistra verso destra) nella seguente maniera:
+Prendete l'Arduino UNO slave e la prima breadboard, inserite il vostro schermo LCD nella stessa, e connettete i 16 pin (da sinistra verso destra) nella seguente maniera:
 * LCD VSS pin a GND
 * LCD VDD pin a 5V
 * LCD V0 al pin di output del potenziometro, dove i due pin di input dello stesso sono collegati uno a GND e l'altro a 5V

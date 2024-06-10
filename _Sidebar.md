@@ -5,5 +5,7 @@
 5. [Setup dei servizi](https://github.com/Matteo04x/Progetto-Architetture-Mandorlini-Spiga/wiki/Servizi-AWS)
 6. [Funzioni Lambda](https://github.com/Matteo04x/Progetto-Architetture-Mandorlini-Spiga/wiki/Funzioni-Lambda)
 7. [Mosquitto](https://github.com/Matteo04x/Progetto-Architetture-Mandorlini-Spiga/wiki/Mosquitto)
-8. [Setup e codice per le schede](https://github.com/Matteo04x/Progetto-Architetture-Mandorlini-Spiga/wiki/Setup-e-codice-per-le-schede)
+8. [MQTT Broker](https://github.com/Matteo04x/Progetto-Architetture-Mandorlini-Spiga/wiki/Setup-e-codice-per-le-schede)
+9. [Raspberry Pi MQTT Client]()
+10. [Arduino MQTT Client]()
 

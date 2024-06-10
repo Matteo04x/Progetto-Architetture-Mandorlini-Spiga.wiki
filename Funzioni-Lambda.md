@@ -16,7 +16,8 @@ Si inizia importando le librerie e le funzioni di sistema necessarie. È importa
     table = dynamodb.Table(table_name)
 
 La funzione lambda_handler è l'entry point di default di una funzione Lambda, un po' come la funzione main di molti linguaggi di programmazione. Infatti, come è solito vedere, prende in ingresso dei parametri; event è il più importante, è un dizionario che ha una struttura diversa in base al servizio che comunica con la funzione Lambda.
-Questa funzione invia il contenuto del campo body di event alla funzione detect_labels che restituirà i risultati dell'analisi. Di seguito tali risultati vengono inviati ad un'altra funzione per essere salvati su una tabella di DynamoDB. Al termine ritorno alla funzione principale lo status code e l'id associato all'analisi dell'immagine corrente. Se l'operazione è andata a buon fine procedo a preparare un dizionario che fungerà da risposta HTTP per il Raspberry. Tale risposta conterrà i dati che verranno mostrati sullo schermo LCD, quali, nomi delle etichette e grado di confidenza.
+Questa funzione invia il contenuto del campo body di event alla funzione detect_labels che restituirà i risultati dell'analisi. Di seguito tali risultati vengono inviati ad un'altra funzione per essere salvati su una tabella di DynamoDB.  
+Al termine, vengono ritornati alla funzione principale lo status code e l'id associato all'analisi dell'immagine corrente. Se l'operazione è andata a buon fine si procede a preparare un dizionario che fungerà da risposta HTTP per il Raspberry. Tale risposta conterrà i dati che verranno mostrati sullo schermo LCD, quali, nomi delle etichette e grado di confidenza.
 
     def lambda_handler(event, context):
 
@@ -125,7 +126,7 @@ La parte iniziale riguarda sempre l'inclusione di librerie e funzioni di sistema
     bucket_name = 'input-faces'
 
 
-La funzione lambda handler, preleva dai parametri della richiesta HTTP lo UUID dell'immagine e lo uso per recuperarla dal bucket S3 in cui era stata salvata. Dopodiché, usando l'altro servizio di Amazon Rekognition, si va ad effettuare il riconoscimento facciale, confrontando tutti volti della collezione. La risposta che ritorna contiene il campo FaceId, il quale, viene utilizzato per verificare se quell'utente fa parte degli utenti autorizzati salvati sulla tabella DynamoDB (in particolare nella tabella sono salvati gli UUID delle immagini, le quali, sono salvate sul bucker S3). Il risultato viene incorporato nella risposta HTTP per il Raspberry.
+La funzione lambda handler, preleva dai parametri della richiesta HTTP lo UUID dell'immagine e li usa per recuperarla dal bucket S3 in cui era stata salvata. Dopodiché, usando l'altro servizio di Amazon Rekognition, si va ad effettuare il riconoscimento facciale, confrontando tutti i volti della collezione. La risposta che ritorna contiene il campo FaceId, il quale, viene utilizzato per verificare se quell'utente fa parte degli utenti autorizzati salvati sulla tabella DynamoDB (in particolare nella tabella sono salvati gli UUID delle immagini, le quali, sono salvate sul bucket S3). Il risultato viene incorporato nella risposta HTTP per il Raspberry.
 
     def lambda_handler(event,context):
  

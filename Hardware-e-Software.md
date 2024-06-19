@@ -14,8 +14,8 @@ L'hardware necessario per la realizzazione del progetto viene elencato di seguit
 * Un bottone
 * Quattro LED di colori diversi (1 giallo, 1 verde, 1 rosso, 1 blu)
 * Sei resistenze da 220 ohm
-* Una resistenza da 10K ohm
-* Un potenziometro da 10K ohm 
+* Una resistenza da 10k ohm
+* Un potenziometro da 10k ohm 
 * Fili di collegamento
 
 **NOTA:** Possono essere utilizzati anche componenti hardware diversi da quelli elencati sopra. Ad esempio, invece di utilizzare due breadboard distinte, è possibile usarne una più grande se disponibile, allo stesso modo, l'uso dell'Arduino MKR WiFi 1010 non è strettamente necessario; qualsiasi modello di Arduino con scheda WiFi integrata può essere utilizzato.
